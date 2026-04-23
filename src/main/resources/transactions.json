@@ -1,0 +1,109 @@
+[
+  {
+    "transactionId": "txn-1001",
+    "userId": "U1",
+    "amount": 5000,
+    "location": "India",
+    "type": "debit",
+    "items": [
+      { "itemId": "I101", "name": "Earphones", "price": 2000, "quantity": 1 },
+      { "itemId": "I102", "name": "Charger", "price": 1500, "quantity": 1 },
+      { "itemId": "I103", "name": "USB Cable", "price": 1500, "quantity": 1 }
+    ]
+  },
+  {
+    "transactionId": "txn-1002",
+    "userId": "U2",
+    "amount": 12000,
+    "location": "Australia",
+    "type": "credit",
+    "items": [
+      { "itemId": "I201", "name": "Keyboard", "price": 4000, "quantity": 1 },
+      { "itemId": "I202", "name": "Mouse", "price": 2000, "quantity": 2 }
+    ]
+  },
+  {
+    "transactionId": "txn-1003",
+    "userId": "U3",
+    "amount": 8000,
+    "location": "USA",
+    "type": "debit",
+    "items": [
+      { "itemId": "I301", "name": "Headphones", "price": 3000, "quantity": 1 },
+      { "itemId": "I302", "name": "Speaker", "price": 5000, "quantity": 1 }
+    ]
+  },
+  {
+    "transactionId": "txn-1004",
+    "userId": "U4",
+    "amount": 15000,
+    "location": "UK",
+    "type": "debit",
+    "items": [
+      { "itemId": "I401", "name": "Monitor", "price": 10000, "quantity": 1 },
+      { "itemId": "I402", "name": "HDMI Cable", "price": 5000, "quantity": 1 }
+    ]
+  },
+  {
+    "transactionId": "txn-1005",
+    "userId": "U5",
+    "amount": 3000,
+    "location": "Canada",
+    "type": "credit",
+    "items": [
+      { "itemId": "I501", "name": "USB Hub", "price": 1500, "quantity": 2 }
+    ]
+  },
+  {
+    "transactionId": "txn-1006",
+    "userId": "U6",
+    "amount": 11000,
+    "location": "Germany",
+    "type": "debit",
+    "items": [
+      { "itemId": "I601", "name": "Laptop Stand", "price": 6000, "quantity": 1 },
+      { "itemId": "I602", "name": "Cooling Pad", "price": 5000, "quantity": 1 }
+    ]
+  },
+  {
+    "transactionId": "txn-1007",
+    "userId": "U7",
+    "amount": 4500,
+    "location": "Singapore",
+    "type": "debit",
+    "items": [
+      { "itemId": "I701", "name": "Webcam", "price": 4500, "quantity": 1 }
+    ]
+  },
+  {
+    "transactionId": "txn-1008",
+    "userId": "U8",
+    "amount": 20000,
+    "location": "UAE",
+    "type": "credit",
+    "items": [
+      { "itemId": "I801", "name": "Tablet", "price": 15000, "quantity": 1 },
+      { "itemId": "I802", "name": "Stylus", "price": 5000, "quantity": 1 }
+    ]
+  },
+  {
+    "transactionId": "txn-1009",
+    "userId": "U9",
+    "amount": 7000,
+    "location": "Japan",
+    "type": "debit",
+    "items": [
+      { "itemId": "I901", "name": "Power Bank", "price": 3500, "quantity": 2 }
+    ]
+  },
+  {
+    "transactionId": "txn-1010",
+    "userId": "U10",
+    "amount": 9500,
+    "location": "France",
+    "type": "debit",
+    "items": [
+      { "itemId": "I1001", "name": "Smart Watch", "price": 9500, "quantity": 1 }
+    ]
+  }
+]
